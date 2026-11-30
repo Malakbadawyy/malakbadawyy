@@ -6,18 +6,18 @@
     "to": "2026-11-30"
   },
   "stats": {
-    "total": 886,
-    "active_days": 115,
+    "total": 890,
+    "active_days": 116,
     "total_days": 366,
     "busiest_day": {
       "date": "2026-06-10",
       "count": 35
     },
-    "daily_average": 2.42,
+    "daily_average": 2.43,
     "current_streak": {
-      "length": 0,
-      "start": null,
-      "end": null
+      "length": 1,
+      "start": "2026-11-30",
+      "end": "2026-11-30"
     },
     "longest_streak": {
       "length": 8,
@@ -37,7 +37,7 @@
       "2026-08": 58,
       "2026-09": 77,
       "2026-10": 27,
-      "2026-11": 88
+      "2026-11": 92
     }
   },
   "days": [
@@ -783,7 +783,7 @@
       "date": "2026-04-02",
       "count": 3,
       "gh_level": 1,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-04-03",
@@ -813,7 +813,7 @@
       "date": "2026-04-07",
       "count": 3,
       "gh_level": 1,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-04-08",
@@ -825,7 +825,7 @@
       "date": "2026-04-09",
       "count": 3,
       "gh_level": 1,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-04-10",
@@ -873,7 +873,7 @@
       "date": "2026-04-17",
       "count": 3,
       "gh_level": 1,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-04-18",
@@ -1245,7 +1245,7 @@
       "date": "2026-06-18",
       "count": 3,
       "gh_level": 1,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-06-19",
@@ -1401,7 +1401,7 @@
       "date": "2026-07-14",
       "count": 3,
       "gh_level": 1,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-07-15",
@@ -1647,7 +1647,7 @@
       "date": "2026-08-24",
       "count": 3,
       "gh_level": 1,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-08-25",
@@ -2055,7 +2055,7 @@
       "date": "2026-10-31",
       "count": 3,
       "gh_level": 1,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-11-01",
@@ -2079,13 +2079,13 @@
       "date": "2026-11-04",
       "count": 3,
       "gh_level": 1,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-11-05",
       "count": 3,
       "gh_level": 1,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-11-06",
@@ -2151,7 +2151,7 @@
       "date": "2026-11-16",
       "count": 3,
       "gh_level": 1,
-      "level": 2
+      "level": 1
     },
     {
       "date": "2026-11-17",
@@ -2233,9 +2233,9 @@
     },
     {
       "date": "2026-11-30",
-      "count": 0,
-      "gh_level": 0,
-      "level": 0
+      "count": 4,
+      "gh_level": 1,
+      "level": 2
     }
   ]
 }
