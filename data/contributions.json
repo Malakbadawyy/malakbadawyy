@@ -6,18 +6,18 @@
     "to": "2026-12-21"
   },
   "stats": {
-    "total": 969,
-    "active_days": 129,
+    "total": 977,
+    "active_days": 130,
     "total_days": 366,
     "busiest_day": {
       "date": "2026-06-10",
       "count": 35
     },
-    "daily_average": 2.65,
+    "daily_average": 2.67,
     "current_streak": {
-      "length": 0,
-      "start": null,
-      "end": null
+      "length": 1,
+      "start": "2026-12-21",
+      "end": "2026-12-21"
     },
     "longest_streak": {
       "length": 8,
@@ -37,7 +37,7 @@
       "2026-09": 77,
       "2026-10": 49,
       "2026-11": 104,
-      "2026-12": 45
+      "2026-12": 53
     }
   },
   "days": [
@@ -2233,9 +2233,9 @@
     },
     {
       "date": "2026-12-21",
-      "count": 0,
-      "gh_level": 0,
-      "level": 0
+      "count": 8,
+      "gh_level": 1,
+      "level": 3
     }
   ]
 }
